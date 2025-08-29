@@ -1,0 +1,93 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #1c1f23;
+  margin: 0;
+  padding: 20;
+  color: #e0e0e0;
+  line-height: 1.6;
+}
+
+.resume {
+  max-width: 850px;
+  margin: auto;
+  padding: 40px;
+  border: 1px solid #ccc;
+  background: #fff;
+}
+
+.header {
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+.header h1 {
+  font-size: 34px;
+  margin: 0;
+  font-weight: bold;
+  color: #1a1a1a;
+}
+
+.header h3 {
+  font-size: 18px;
+  margin: 5px 0;
+  color: #444;
+}
+
+.header .contact {
+  font-size: 14px;
+  margin-top: 8px;
+  color: #555;
+}
+
+section {
+  margin-bottom: 25px;
+}
+
+section h2 {
+  font-size: 18px;
+  font-weight: bold;
+  color: #1a1a1a;
+  border-bottom: 2px solid #ddd;
+  padding-bottom: 5px;
+  margin-bottom: 12px;
+  text-transform: uppercase;
+}
+
+.entry {
+  margin-bottom: 15px;
+  display: flex;
+}
+
+.date {
+  width: 160px;
+  font-weight: bold;
+  color: #444;
+  font-size: 14px;
+}
+
+.entry div {
+  flex: 1;
+}
+
+.entry h4 {
+  margin: 0;
+  font-size: 16px;
+  color: #222;
+}
+
+.entry p, .entry ul {
+  margin: 4px 0;
+  font-size: 14px;
+  color: #555;
+}
+
+ul {
+  list-style: disc inside;
+  padding: 0;
+  margin: 0;
+}
+
+ul li {
+  margin: 3px 0;
+  font-size: 14px;
+}
